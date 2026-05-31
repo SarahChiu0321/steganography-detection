@@ -1,0 +1,31 @@
+# ── Dataset images (too large for Git, generated locally) ──
+data/raw/*
+data/cover/*
+data/stego/*
+dataset/train/cover/*
+dataset/train/stego/*
+dataset/val/cover/*
+dataset/val/stego/*
+dataset/test/cover/*
+dataset/test/stego/*
+
+# Keep empty-folder placeholders
+!**/.gitkeep
+
+# ── Auto-generated output ──
+labels.json
+logs/*.log
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ── System / editor ──
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
