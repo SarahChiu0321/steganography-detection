@@ -219,3 +219,29 @@ for entry in labels["train"]:
 | verify_dataset.py | Checks file integrity, class balance, LSB extraction |
 | fetch_corpus.py | Downloads public-domain English text from Project Gutenberg |
 | clean_dataset.py | Clears generated files |
+
+---
+
+## Tests
+
+`tests/test_roundtrip.py` embeds a text into an image and extracts it again for
+all six settings (1 or 2 bits per channel × sequential, uniform, row). The
+extracted text must match the original exactly, and no channel value may change
+by more than 2^bits − 1.
+
+```
+python tests/test_roundtrip.py
+```
+
+---
+
+## Full Project
+
+This repository is Part 1 (dataset pipeline) of a four-person course project.
+The detection model (SRM residuals + SRNet-inspired CNN) and the FastAPI web
+demo are in the team repository:
+[brianhuang326/FinalProject](https://github.com/brianhuang326/FinalProject).
+
+My parts of the project: the LSB embedding/extraction module, the dataset
+pipeline in this repository, and in the web demo the result display, security
+alert banner, hidden-text extraction and the exportable scan log.
